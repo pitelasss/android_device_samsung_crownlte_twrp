@@ -16,10 +16,10 @@ minimal manifest, builds `recoveryimage`, repacks it into the Samsung 9810
 format with `twrp_repack.py` (DTBH in the dt slot + SEANDROIDENFORCE) and
 publishes to the `builds` branch:
 
-- `TWRP-crownlte.zip` - flash from any TWRP/OrangeFox; picks the F or N image
+- `twrp-3.7.1_12-0-crownlte.zip` - flash from any TWRP/OrangeFox; picks the F or N image
   from the bootloader name and checks it before and after flashing.
-- `TWRP-crownlte-F.tar` - Odin (AP) for the N960F.
-- `TWRP-crownlte-N.tar` - Odin (AP) for the N960N.
+- `twrp-3.7.1_12-0-crownlte.img` / `.img.tar` - image / Odin (AP) for the N960F.
+- `twrp-3.7.1_12-0-crownltekor.img` / `.img.tar` - image / Odin (AP) for the N960N.
 
 Local build:
 
