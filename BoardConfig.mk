@@ -76,7 +76,7 @@ TW_EXCLUDE_DEFAULT_USB_INIT := true
 # NOTE: the DS-ACK kernel only unpacks gzip ramdisks -> keep the default gzip ramdisk.
 
 # S Pen "pad" (virtual mouse) -> do not show a mouse cursor
-TW_INPUT_BLACKLIST := "sec_e-pen-pad\x0asec_virtual-e-pen"
+TW_INPUT_BLACKLIST := "sec_e-pen-pad sec_virtual-e-pen"
 
 # Battery % in the status bar: read /sys/class/power_supply/battery directly
 # (the health HAL path shows an empty/"!" battery on Exynos 9810)
