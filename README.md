@@ -6,7 +6,7 @@ the matching kernel and DTB for each model.
 
 ## Kernel
 
-`prebuilt/F` (N960F) and `prebuilt/N` (N960N): DS-ACK V1.15 kernel, permissive
+`prebuilt/F` (N960F) and `prebuilt/N` (N960N): DS-ACK V1.11 kernel, permissive (sec_debug, /proc/last_kmsg)
 (recovery only; the ROM keeps its own kernel).
 
 ## Build
